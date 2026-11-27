@@ -1,3 +1,11 @@
+// Servidor http simples
+// Testes:
+//           http://localhost:3000
+
+
+"use strict";
+
+
 let http = require('http');
 
 
