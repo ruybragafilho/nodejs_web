@@ -1,3 +1,6 @@
+//
+//  https://dev.to/moprius/desenvolvendo-aplicacoes-web-com-nodejs-do-primeiro-servidor-ao-seu-proprio-roteador-de-urls-4l7a
+//
 // Servidor http com query string
 // Testes:
 //           http://localhost:3000?nome=joao&idade=30

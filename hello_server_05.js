@@ -1,4 +1,7 @@
-// Servidor http e hatml separados
+//
+//  https://dev.to/moprius/desenvolvendo-aplicacoes-web-com-nodejs-do-primeiro-servidor-ao-seu-proprio-roteador-de-urls-4l7a
+//
+// Servidor http e html separados
 // Testes:
 //           http://localhost:3000
 
