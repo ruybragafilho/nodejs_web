@@ -3,7 +3,7 @@
 //
 // Servidor http com query string
 // Testes:
-//           http://localhost:3000?nome=joao&idade=30
+//           http://localhost:3000?nome=joao&idade=32&nacionalidade=brasileira
 
 
 
@@ -19,16 +19,16 @@ let server = http.createServer( function(request, response ) {
     response.writeHead(200, {"Content-Type": "text/html"});
 
     response.write("<h1>Dados da query string</h1>");
-    let result = url.parse(request.url, true);
-    for(let key in result.query){
-        response.write("<h2>"+ key +" : "+ result.query[key] +"</h2>");
+    let query = url.parse(request.url, true).query;
+    for(let key in query){
+        response.write("<h2>"+ key +" : "+ query[key] +"</h2>");
     }
 
     response.end();
-    
+
 });
 
 
 server.listen( 3000, function() {
-    console.log('Servidor http.');
+    console.log('Servidor HTTP rodando!');
 });

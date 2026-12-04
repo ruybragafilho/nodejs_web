@@ -31,10 +31,10 @@ let server = http.createServer( function(request, response) {
     }
 
     response.end();
-    
+
 });
 
 
 server.listen( 3000, function() {
-    console.log('Servidor rodando!');
+    console.log('Servidor HTTP rodando!');
 });

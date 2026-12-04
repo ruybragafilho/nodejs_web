@@ -22,5 +22,5 @@ let server = http.createServer( function(request, response) {
 
 
 server.listen( 3000, function() {
-    console.log('Servidor Hello World rodando!');
+    console.log('Servidor HTTP rodando!');
 });
